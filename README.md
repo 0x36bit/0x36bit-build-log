@@ -28,6 +28,13 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 - Dipelajari: Konsistensi lebih mudah dijaga dengan format pendek yang sama setiap hari.
 - Berikutnya: Menambah entri dari garapan proyek atau bounty berikutnya pada hari pekerjaan itu dilakukan, beserta tautan atau ringkasan hasilnya bila publik.
 
+### 2026-12-19
+
+- Dikerjakan: Mempublikasikan repo proyek Patungan (aplikasi patungan/split-bill berbasis Stellar claimable balances untuk hackathon Stellar Hacks: Full Orbit), memverifikasi ulang test suite, dan menulis draf submission hackathon. Melanjutkan rutinitas quest harian gratis dan pengecekan listing skill video yang baru lolos review dan tayang publik.
+- Hasil: Repo Patungan kini publik di github.com/0x36bit/patungan, test lolos 6/6 dengan build bersih, draf submission siap; enam listing skill video berstatus Live. Deploy demo dan submit final hackathon masih antre menuju target submit 2026-12-27.
+- Dipelajari: Memisahkan alur klaim penyelenggara sebelum deadline dan refund mandiri pembayar setelah deadline membuat desain patungan tanpa kustodian lebih mudah diuji di testnet.
+- Berikutnya: Deploy demo Patungan, poles README/submission, lalu submit sebelum deadline; lanjutkan jurnal harian dari pekerjaan nyata berikutnya.
+
 ## Rencana ke depan
 
 - Setiap hari kerja: tambahkan satu entri jurnal atau commit kode/catatan dari pekerjaan nyata hari itu.
