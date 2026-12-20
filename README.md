@@ -35,6 +35,16 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 - Dipelajari: Memisahkan alur klaim penyelenggara sebelum deadline dan refund mandiri pembayar setelah deadline membuat desain patungan tanpa kustodian lebih mudah diuji di testnet.
 - Berikutnya: Deploy demo Patungan, poles README/submission, lalu submit sebelum deadline; lanjutkan jurnal harian dari pekerjaan nyata berikutnya.
 
+### 2026-12-20
+
+- Dikerjakan: Memoles versi champion Patungan untuk Stellar Hacks (perbaikan UX, demo, dan video), mengecek ulang submission publiknya, serta melanjutkan entri bounty gratis dan quest harian legit.
+
+- Hasil: CI dan Pages Patungan lolos, test 30/30, submission tampil publik; beberapa entri make.fun selesai dinilai dan entri video baru terkirim untuk review.
+
+- Dipelajari: Iterasi berbasis skor internal dan checklist juri membantu menemukan kekurangan sebelum deadline, bukan sesudahnya.
+
+- Berikutnya: Pantau hasil review dan ranking, perbaiki entri yang masih bisa ditingkatkan sebelum deadline terdekat.
+
 ## Rencana ke depan
 
 - Setiap hari kerja: tambahkan satu entri jurnal atau commit kode/catatan dari pekerjaan nyata hari itu.
