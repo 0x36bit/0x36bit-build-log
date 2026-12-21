@@ -45,6 +45,16 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 
 - Berikutnya: Pantau hasil review dan ranking, perbaiki entri yang masih bisa ditingkatkan sebelum deadline terdekat.
 
+### 2026-12-21
+
+- Dikerjakan: Riset lanjutan untuk bounty Sharpe desk (menyaring belasan varian kandidat), memantau hasil entri make.fun yang sedang dinilai, menyiapkan draf entri untuk bounty gratis yang baru dibuka, dan rutinitas quest harian legit.
+
+- Hasil: Belum ada kandidat Sharpe yang melewati margin secara robust, jadi tidak ada submit asal-asalan; beberapa entri selesai dinilai dan sisanya masih dalam proses grading; draf entri bounty baru siap dikirim.
+
+- Dipelajari: Menolak submit ketika bukti statistik belum kuat lebih baik daripada membakar kesempatan pada kandidat yang lemah.
+
+- Berikutnya: Lanjutkan pencarian finding Sharpe sebelum deadline 24 Desember, pantau ranking final entri hari ini, dan kirim entri yang sudah disiapkan.
+
 ## Rencana ke depan
 
 - Setiap hari kerja: tambahkan satu entri jurnal atau commit kode/catatan dari pekerjaan nyata hari itu.
