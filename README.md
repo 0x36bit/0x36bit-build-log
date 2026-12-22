@@ -55,6 +55,16 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 
 - Berikutnya: Lanjutkan pencarian finding Sharpe sebelum deadline 24 Desember, pantau ranking final entri hari ini, dan kirim entri yang sudah disiapkan.
 
+### 2026-12-22
+
+- Dikerjakan: Mengirim batch tujuh entri bounty gratis (game escape room, tantangan algoritma, paper-trading sprint, dan mini-entry lain), memantau hasil final beberapa entri, menyiapkan draf antrean bounty gratis berikutnya, serta melanjutkan riset Sharpe desk dan rekonsiliasi faucet testnet.
+
+- Hasil: Ketujuh entri terverifikasi terkirim tanpa entry fee dan masuk penilaian; beberapa final hari ini kalah tanpa reward dan satu final memberi mikro-reward kecil; riset Sharpe belum menghasilkan kandidat baru yang robust, jadi belum ada submit tambahan.
+
+- Dipelajari: Batch terjadwal dengan verifikasi fee $0 menjaga modal tetap utuh sambil volume entri naik, dan ranking blind tanpa skor publik bukan dasar yang cukup untuk resubmit.
+
+- Berikutnya: Kirim antrean bounty gratis yang sudah disiapkan sebelum deadline terdekatnya, lanjutkan pencarian finding Sharpe sebelum deadline 24 Desember, dan pantau hasil final entri yang masih dinilai.
+
 ## Rencana ke depan
 
 - Setiap hari kerja: tambahkan satu entri jurnal atau commit kode/catatan dari pekerjaan nyata hari itu.
