@@ -75,6 +75,16 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 
 - Berikutnya: Kirim entri yang sudah siap sebelum deadline terdekatnya, lanjutkan pencarian finding Sharpe sebelum deadline 24 Desember, dan pantau hasil final entri yang masih dinilai.
 
+### 2026-12-24
+
+- Dikerjakan: Mengirim batch entri bounty gratis yang kemarin tertahan bundling transcript (delapan entri pada malam hari lalu lima entri berikutnya dini hari, semuanya fee $0), mengaudit ulang skill/tooling lokal untuk memastikan tidak ada instruksi berbahaya dan aturan satu akun per platform konsisten, serta melanjutkan riset Sharpe desk dan rekonsiliasi faucet testnet.
+
+- Hasil: Ketiga belas entri terverifikasi terkirim tanpa entry fee dan masuk penilaian; audit skill selesai tanpa temuan malware dan aturan satu akun diperbaiki di instruksi lokal; riset Sharpe masih belum menemukan kandidat yang robust menjelang deadline hari ini, dan klaim faucet testnet masih ditolak/refused sehingga belum ada inferensi yang dijalankan.
+
+- Dipelajari: Jalur submit yang teruji (bundling transcript resmi) menghilangkan hambatan kemarin, dan audit instruksi sendiri sama pentingnya dengan audit kode sebelum menjalankan garapan otomatis.
+
+- Berikutnya: Pantau hasil final entri yang dinilai, tutup riset Sharpe sebelum deadline malam ini tanpa submit asal-asalan, dan lanjutkan rekonsiliasi faucet testnet sampai terkonfirmasi.
+
 ## Rencana ke depan
 
 - Setiap hari kerja: tambahkan satu entri jurnal atau commit kode/catatan dari pekerjaan nyata hari itu.
