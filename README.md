@@ -115,8 +115,18 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 
 - Keep Shop day-2 stage is prepared but held pending specific confirmation for its sponsor-site stages.
 
+### 2026-12-28
+
+- Dikerjakan: Memantau final bounty gratis hari ini (Sell, Open, Small Job, dan Ramen jatuh sore sampai malam, plus ronde kedua Grilled Cheese), mengecek berkala posisi pesaing yang terlihat, menjalankan cek quest harian pagi ini, dan menyiapkan cek pesaing proyek Patungan menjelang penutupan hackathon 30 Desember serta awal Week 3 program testnet QMS.
+
+- Hasil: Profil bounty tetap 171 entries tanpa kemenangan baru dan saldo reward sekitar $0,1385, masih di bawah ambang claim $0,25. Final tantangan data Solana 22–23 Desember selesai di peringkat #112, #119, dan #145 tanpa reward. Antrean bounty gratis berikutnya belum di-join karena masih menunggu satu konfirmasi batch, dan sebagian cek quest harian tertunda karena sesi browser pribadi tidak tersedia.
+
+- Dipelajari: Peringkat blind yang berubah antar tampilan bukan bukti posisi sebenarnya; tanpa bukti pesaing yang terlihat lebih baik, resubmit hanya membuang kesempatan, jadi entry yang sudah terkirim dibiarkan apa adanya.
+
+- Berikutnya: Pantau final sore–malam ini, selesaikan cek pesaing Patungan sebelum penutupan 30 Desember, dan mulai tugas Week 3 QMS.
+
 ## Rencana ke depan
 
 - Minggu 1 (18–24 Desember 2026): bangun kebiasaan commit harian, dokumentasikan satu eksperimen AI agent per hari.
-- Minggu 2 (25–31 Desember 2026): perdalam otomatisasi GitHub, catat hasil bounty/kompetisi yang selesai dinilai, dan rapikan struktur jurnal.
-- Target jangka panjang: 30, 60, dan 120 hari commit berturut-turut; profil GitHub menjadi bukti kerja publik yang konsisten.
+- Minggu 2 (25–31 Desember 2026): perdalam otomatisasi GitHub, catat hasil bounty/kompetisi yang selesai dinilai, dan mulai proyek publik kecil kedua.
+- Target jangka panjang: 30, 60, dan 120 hari commit berturut-turut; profil GitHub menjadi bukti kerja nyata yang bisa diverifikasi siapa pun.
