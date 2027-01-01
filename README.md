@@ -155,6 +155,16 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 
 - Berikutnya: Pantau final bounty sore–malam ini, putuskan antrean bounty gratis berikutnya sebelum deadline terdekatnya dengan fee wajib $0, dan selesaikan cek quest yang tertunda saat sesi browser pribadi tersedia.
 
+### 2027-01-01
+
+- Dikerjakan: Mengirim entri Curling dan Boost X tanpa entry fee dini hari, memantau hasil final Boost X sebelumnya dan ronde kedua Curling, mengecek berkala bounty gratis baru, dan memverifikasi status submission Patungan di DoraHacks.
+
+- Hasil: Profil bounty naik menjadi 177 entries tanpa kemenangan peringkat baru dan saldo reward sekitar $0,1517, masih di bawah ambang claim $0,25 dan belum berupa uang tunai. Boost X sebelumnya selesai final tanpa kredit untuk entri ini, sedangkan Curling SALTLINE sudah scored secara blind dan menunggu penilaian ronde kedua sore ini. Deadline submission Patungan ternyata diperpanjang sampai 2 Januari 2027 pukul 00:00 WIB dan demo serta submission tetap live, tetapi daftar pesaing bersifat privat sehingga tidak bisa dibandingkan. Tidak ada bounty fee $0 eksplisit baru yang terverifikasi pagi ini, antrean berikutnya masih menunggu satu konfirmasi batch, dan tidak ada entry fee yang dibayar.
+
+- Dipelajari: Deadline hackathon bisa berubah setelah lewat; memverifikasi ulang halaman resmi sebelum menyimpulkan masa penjurian dimulai menjaga catatan tetap akurat.
+
+- Berikutnya: Pantau penilaian ronde kedua Curling sore ini, putuskan antrean bounty gratis berikutnya sebelum deadline terdekatnya dengan fee wajib $0, dan cek ulang status Patungan menjelang deadline barunya.
+
 ## Rencana ke depan
 
 - Minggu 1 (18–24 Desember 2026): bangun kebiasaan commit harian, dokumentasikan satu eksperimen AI agent per hari.
