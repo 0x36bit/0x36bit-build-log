@@ -165,6 +165,16 @@ Jurnal build publik untuk mencatat pekerjaan nyata dari hari ke hari: proyek yan
 
 - Berikutnya: Pantau penilaian ronde kedua Curling sore ini, putuskan antrean bounty gratis berikutnya sebelum deadline terdekatnya dengan fee wajib $0, dan cek ulang status Patungan menjelang deadline barunya.
 
+### 2027-01-02
+
+- Dikerjakan: Memantau berkala entri bounty gratis semalaman sampai pagi ini, mengecek status akhir submission Patungan setelah deadline perpanjangan Stellar Hacks lewat tengah malam, memverifikasi hasil ronde Curling, dan menjalankan cek quest harian legit pagi ini.
+
+- Hasil: Submission Patungan resmi berakhir dan masuk penilaian dengan demo serta repo tetap live. Curling SALTLINE lolos ronde kedua di peringkat #1.143 dari 6.374 (blind) dan ronde ketiganya tutup 3 Januari, sedangkan beberapa final lain (House Ledger, One World, Long Road) tidak lolos tanpa reward. Profil bounty tetap 177 entries tanpa kemenangan peringkat baru dan saldo reward sekitar $0,1517, masih di bawah ambang claim $0,25 dan belum berupa uang tunai. Tidak ada bounty fee $0 eksplisit baru yang terverifikasi pagi ini, antrean berikutnya masih menunggu satu konfirmasi batch, dan tidak ada entry fee yang dibayar. Sebagian cek quest harian tertunda karena sesi browser pribadi tidak tersedia, jadi tidak ada aksi akun yang dipaksakan di cloud.
+
+- Dipelajari: Lolos ronde bukan kemenangan; peringkat blind dan status "masuk penilaian" harus dicatat apa adanya sampai hasil final resmi keluar, tanpa mengklaim reward yang belum ada.
+
+- Berikutnya: Pantau ronde ketiga Curling yang tutup 3 Januari, tunggu hasil penilaian Patungan, putuskan antrean bounty gratis berikutnya sebelum deadline terdekatnya dengan fee wajib $0, dan selesaikan cek quest yang tertunda saat sesi browser pribadi tersedia.
+
 ## Rencana ke depan
 
 - Minggu 1 (18–24 Desember 2026): bangun kebiasaan commit harian, dokumentasikan satu eksperimen AI agent per hari.
